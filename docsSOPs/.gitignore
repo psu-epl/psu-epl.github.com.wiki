@@ -7,6 +7,7 @@
 # images
 *.jpg
 *.png
+*.gif
 
 # downloaded headers
 *.header
